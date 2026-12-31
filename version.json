@@ -1,1 +1,14 @@
-{"versionCode":122,"versionName":"5.6","apkUrl":"https://github.com/Mashrafe0274/my-strength-builder-updates/releases/download/v5.6/My-Strength-Builder.apk","sha256":"92dc4b75ff7f356cc8c9763cf73f8fb27c64ba14571f85e2a34fa68b132b73e6","changes":["Main logo everywhere, splash line and smooth transitions","Rescue Button is now a main feature: 2-minute block screen that cannot be closed, then phone locks","Adult Story blocking is now a visible main feature with on/off","104 audit bugs fixed: protection, backup, notifications, search, widget and update safety"]}
+{
+  "versionCode": 124,
+  "versionName": "5.8",
+  "apkUrl": "https://github.com/Mashrafe0274/my-strength-builder-updates/releases/download/v5.8/My-Strength-Builder.apk",
+  "sha256": "ee3f9315b653906466a69c2d1f4206e84a1425f8073a9a5fb8b79f9f870c0075",
+  "changes": [
+    "Expand/click toggle is included in this build",
+    "116 audit bugs fixed: protection, backup, notifications, search, widget and update safety"
+  ],
+  "changes_bn": [
+    "এক্সপ্যান্ড/ক্লিক টগল এই বিল্ডে অন্তর্ভুক্ত করা হয়েছে",
+    "116 অডিট বাগ ঠিক করা হয়েছে: সুরক্ষা, ব্যাকআপ, নোটিফিকেশন, সার্চ, উইজেট ও আপডেট নিরাপত্তা"
+  ]
+}
